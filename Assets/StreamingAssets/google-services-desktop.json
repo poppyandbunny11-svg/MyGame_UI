@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "183241167993",
+    "project_id": "project-game-50eb3",
+    "storage_bucket": "project-game-50eb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183241167993:android:8671f3629f445753e530a8",
+        "android_client_info": {
+          "package_name": "com.earth.eqsolvinggame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "183241167993-1i4eh1l6mia6mqqin0e7vk828ushd0jk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.earth.eqsolvinggame",
+            "certificate_hash": "15985fb5e78d28c276c1f6854f378fc56bdb4fed"
+          }
+        },
+        {
+          "client_id": "183241167993-icr12k1kkl4qggq9vg5fgk6enm5jsp26.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHtNSu7D9p8iHeiKHHVEFfl6uq7Z-P2PY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "183241167993-icr12k1kkl4qggq9vg5fgk6enm5jsp26.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,4 @@
+repository "GOTY/GOTY@18967861864610@cloud"
+  path "/"
+    br "/main"
+    co "/main"

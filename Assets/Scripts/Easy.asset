@@ -1,0 +1,316 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 608a8d1e5a4311e469274e679a792e86, type: 3}
+  m_Name: Easy
+  m_EditorClassIdentifier: 
+  difficultyName: easy
+  questionList:
+  - questionText: 5x - 4 = -29
+    correctAnswer: -5
+    wrongAnswers: 01000000fcfffffffdffffff0500000003000000
+  - questionText: 9x + 2 = -43
+    correctAnswer: -5
+    wrongAnswers: f7ffffff01000000f6ffffff05000000f1ffffff
+  - questionText: 3x + 10 = -11
+    correctAnswer: -7
+    wrongAnswers: 03000000f5fffffff7fffffff1fffffffdffffff
+  - questionText: 7x + 13 = -36
+    correctAnswer: -7
+    wrongAnswers: efffffff01000000f8fffffffafffffff6ffffff
+  - questionText: 7x - 9 = 26
+    correctAnswer: 5
+    wrongAnswers: fbffffffffffffff01000000090000000d000000
+  - questionText: 2x - 7 = -15
+    correctAnswer: -4
+    wrongAnswers: f7fffffffdfffffff6ffffff0300000005000000
+  - questionText: 9x - 14 = -104
+    correctAnswer: -10
+    wrongAnswers: eeffffffedffffffeffffffff3fffffff1ffffff
+  - questionText: 7x + 19 = 82
+    correctAnswer: 9
+    wrongAnswers: 04000000020000000e000000ffffffff0f000000
+  - questionText: 3x + 5 = -25
+    correctAnswer: -10
+    wrongAnswers: fdfffffff4fffffff0fffffffffffffffcffffff
+  - questionText: 2x - 13 = -21
+    correctAnswer: -4
+    wrongAnswers: f9ffffff01000000f4ffffff02000000ffffffff
+  - questionText: 5x + 6 = 36
+    correctAnswer: 6
+    wrongAnswers: 100000000a0000000c0000000b00000009000000
+  - questionText: 4x - 2 = -18
+    correctAnswer: -4
+    wrongAnswers: f2fffffffafffffffffffffff7fffffff4ffffff
+  - questionText: 4x - 5 = -37
+    correctAnswer: -8
+    wrongAnswers: f0ffffffeffffffff7fffffffcfffffff2ffffff
+  - questionText: 8x + 2 = 34
+    correctAnswer: 4
+    wrongAnswers: 0b0000000a000000fafffffffdffffff05000000
+  - questionText: 8x - 2 = 78
+    correctAnswer: 10
+    wrongAnswers: 0200000003000000130000000800000014000000
+  - questionText: 2x + 12 = 18
+    correctAnswer: 3
+    wrongAnswers: 0c000000faffffff050000000600000004000000
+  - questionText: 10x + 2 = -28
+    correctAnswer: -3
+    wrongAnswers: f3ffffff0100000007000000f8ffffff02000000
+  - questionText: 10x + 19 = 99
+    correctAnswer: 8
+    wrongAnswers: 0600000011000000feffffff090000000b000000
+  - questionText: 6x + 7 = -17
+    correctAnswer: -4
+    wrongAnswers: fdfffffff2ffffff060000000200000005000000
+  - questionText: 9x - 20 = 70
+    correctAnswer: 10
+    wrongAnswers: 08000000120000000d0000000400000001000000
+  - questionText: 6x + 15 = -33
+    correctAnswer: -8
+    wrongAnswers: eefffffffdfffffff5fffffffefffffff4ffffff
+  - questionText: 2x + 19 = 39
+    correctAnswer: 10
+    wrongAnswers: 110000000d0000000f0000000800000005000000
+  - questionText: 9x - 2 = 43
+    correctAnswer: 5
+    wrongAnswers: 01000000080000000a000000fdffffff02000000
+  - questionText: 3x - 9 = 3
+    correctAnswer: 4
+    wrongAnswers: fbffffff0700000005000000fefffffffcffffff
+  - questionText: 6x - 4 = -28
+    correctAnswer: -4
+    wrongAnswers: fbfffffffffffffff3fffffff8fffffff7ffffff
+  - questionText: 5x - 5 = 20
+    correctAnswer: 5
+    wrongAnswers: feffffff04000000010000000f0000000e000000
+  - questionText: 8x - 13 = -77
+    correctAnswer: -8
+    wrongAnswers: fefffffff9fffffff7ffffffeeffffffefffffff
+  - questionText: 8x + 13 = 37
+    correctAnswer: 3
+    wrongAnswers: fdffffff060000000a00000008000000faffffff
+  - questionText: 8x - 2 = 22
+    correctAnswer: 3
+    wrongAnswers: 0b0000000a000000faffffff01000000ffffffff
+  - questionText: 2x + 1 = -13
+    correctAnswer: -7
+    wrongAnswers: f7fffffff5ffffffeffffffff3fffffffbffffff
+  - questionText: 9x + 16 = -29
+    correctAnswer: -5
+    wrongAnswers: f7fffffff3fffffff9ffffff0400000001000000
+  - questionText: 9x - 12 = -30
+    correctAnswer: -2
+    wrongAnswers: 020000000500000007000000f4ffffff06000000
+  - questionText: 7x + 4 = -66
+    correctAnswer: -10
+    wrongAnswers: edfffffffdfffffffafffffffffffffff8ffffff
+  - questionText: 4x - 4 = 12
+    correctAnswer: 4
+    wrongAnswers: fbfffffffcffffff020000000500000001000000
+  - questionText: 10x + 17 = 97
+    correctAnswer: 8
+    wrongAnswers: 0f00000011000000010000000e00000002000000
+  - questionText: 5x - 14 = -24
+    correctAnswer: -2
+    wrongAnswers: fdffffff0800000007000000ffffffff02000000
+  - questionText: 4x + 16 = -8
+    correctAnswer: -6
+    wrongAnswers: f1fffffffcfffffff6fffffffffffffff3ffffff
+  - questionText: 4x - 15 = 21
+    correctAnswer: 9
+    wrongAnswers: 100000000b000000040000000f00000001000000
+  - questionText: 9x - 10 = -82
+    correctAnswer: -8
+    wrongAnswers: effffffffdfffffffffffffff9fffffff3ffffff
+  - questionText: 9x + 12 = -69
+    correctAnswer: -9
+    wrongAnswers: fbffffffeefffffff8fffffff9ffffffffffffff
+  - questionText: 4x + 2 = -6
+    correctAnswer: -2
+    wrongAnswers: fbffffff03000000f8ffffff0500000008000000
+  - questionText: 7x + 6 = 48
+    correctAnswer: 6
+    wrongAnswers: 080000000b0000000e0000000500000002000000
+  - questionText: 6x - 4 = -16
+    correctAnswer: -2
+    wrongAnswers: 0800000002000000fffffffffdfffffffbffffff
+  - questionText: 10x + 4 = -36
+    correctAnswer: -4
+    wrongAnswers: f7fffffff6fffffffbfffffff5fffffffaffffff
+  - questionText: 4x - 19 = -39
+    correctAnswer: -5
+    wrongAnswers: fcfffffff8ffffff0400000001000000f1ffffff
+  - questionText: 4x + 7 = 15
+    correctAnswer: 2
+    wrongAnswers: fcffffff0100000008000000f9ffffff07000000
+  - questionText: 7x - 4 = -18
+    correctAnswer: -2
+    wrongAnswers: fafffffffffffffffcffffff01000000f7ffffff
+  - questionText: 5x - 2 = 38
+    correctAnswer: 8
+    wrongAnswers: 110000000f000000090000000b0000000e000000
+  - questionText: 6x - 14 = -56
+    correctAnswer: -7
+    wrongAnswers: effffffff6fffffff1fffffff5ffffff03000000
+  - questionText: 10x - 9 = 91
+    correctAnswer: 10
+    wrongAnswers: 0600000008000000040000000c00000001000000
+  - questionText: 9x - 1 = 80
+    correctAnswer: 9
+    wrongAnswers: 0100000010000000050000000e0000000b000000
+  - questionText: 8x + 7 = -65
+    correctAnswer: -9
+    wrongAnswers: fcffffffeffffffff8fffffff9fffffffdffffff
+  - questionText: 6x - 19 = -7
+    correctAnswer: 2
+    wrongAnswers: 080000000b000000fbffffff0c00000007000000
+  - questionText: 5x + 4 = -46
+    correctAnswer: -10
+    wrongAnswers: ecfffffffbfffffff1ffffffedfffffff0ffffff
+  - questionText: 3x + 9 = 15
+    correctAnswer: 2
+    wrongAnswers: 0b0000000600000007000000fafffffffcffffff
+  - questionText: 5x + 16 = -14
+    correctAnswer: -6
+    wrongAnswers: f8fffffff5fffffff7ffffff03000000f6ffffff
+  - questionText: 9x + 6 = 96
+    correctAnswer: 10
+    wrongAnswers: 0c0000001100000013000000070000000e000000
+  - questionText: 4x + 10 = 34
+    correctAnswer: 6
+    wrongAnswers: 0c000000100000000d00000004000000ffffffff
+  - questionText: 3x + 4 = -2
+    correctAnswer: -2
+    wrongAnswers: 06000000fbffffff05000000fffffffff7ffffff
+  - questionText: 3x - 18 = -12
+    correctAnswer: 2
+    wrongAnswers: 0600000001000000050000000800000004000000
+  - questionText: 4x - 12 = 0
+    correctAnswer: 3
+    wrongAnswers: fffffffffdffffff0100000002000000fcffffff
+  - questionText: 9x - 1 = -91
+    correctAnswer: -10
+    wrongAnswers: f5fffffffbfffffff0fffffff7fffffff2ffffff
+  - questionText: 9x + 19 = 91
+    correctAnswer: 8
+    wrongAnswers: ffffffff0e00000009000000070000000c000000
+  - questionText: 10x - 2 = 88
+    correctAnswer: 9
+    wrongAnswers: 050000000f0000000c000000080000000b000000
+  - questionText: 9x + 6 = 69
+    correctAnswer: 7
+    wrongAnswers: 04000000010000000a0000000500000002000000
+  - questionText: 8x + 16 = -16
+    correctAnswer: -4
+    wrongAnswers: 06000000fbfffffff3fffffff2fffffff4ffffff
+  - questionText: 7x + 14 = -35
+    correctAnswer: -7
+    wrongAnswers: 02000000feffffff01000000f3ffffffffffffff
+  - questionText: 6x - 15 = -3
+    correctAnswer: 2
+    wrongAnswers: 0c000000070000000a00000008000000fbffffff
+  - questionText: 7x - 18 = -81
+    correctAnswer: -9
+    wrongAnswers: fafffffff4fffffff3ffffff01000000fcffffff
+  - questionText: 7x + 6 = -64
+    correctAnswer: -10
+    wrongAnswers: f0fffffffffffffff1ffffffedfffffffdffffff
+  - questionText: 5x + 3 = -17
+    correctAnswer: -4
+    wrongAnswers: fbfffffffdfffffff4fffffffffffffff3ffffff
+  - questionText: 7x + 8 = -6
+    correctAnswer: -2
+    wrongAnswers: fbffffff0500000004000000f9ffffffffffffff
+  - questionText: 4x - 4 = 24
+    correctAnswer: 7
+    wrongAnswers: 09000000ffffffff050000000a0000000d000000
+  - questionText: 3x - 15 = -39
+    correctAnswer: -8
+    wrongAnswers: f9fffffff2ffffffeefffffff5ffffff01000000
+  - questionText: 8x - 10 = -26
+    correctAnswer: -2
+    wrongAnswers: faffffff06000000fffffffffbffffff08000000
+  - questionText: 5x + 17 = -28
+    correctAnswer: -9
+    wrongAnswers: f4fffffff5ffffffedfffffffafffffffeffffff
+  - questionText: 8x + 16 = -48
+    correctAnswer: -8
+    wrongAnswers: f0fffffff2fffffffcffffff02000000f6ffffff
+  - questionText: 3x - 11 = 19
+    correctAnswer: 10
+    wrongAnswers: 1200000003000000060000000100000009000000
+  - questionText: 10x + 2 = -78
+    correctAnswer: -8
+    wrongAnswers: fdffffffeefffffffbfffffffcfffffff5ffffff
+  - questionText: 5x + 17 = 62
+    correctAnswer: 9
+    wrongAnswers: 0c00000013000000110000000700000006000000
+  - questionText: 10x - 20 = -60
+    correctAnswer: -4
+    wrongAnswers: 02000000fdfffffff4fffffff2fffffff9ffffff
+  - questionText: 7x + 1 = 57
+    correctAnswer: 8
+    wrongAnswers: 010000000700000006000000100000000d000000
+  - questionText: 3x + 20 = 50
+    correctAnswer: 10
+    wrongAnswers: 100000000f000000060000001200000009000000
+  - questionText: 5x - 15 = -30
+    correctAnswer: -3
+    wrongAnswers: f9fffffff4fffffffefffffff3ffffff01000000
+  - questionText: 8x - 15 = -31
+    correctAnswer: -2
+    wrongAnswers: 01000000f5fffffff8fffffff4ffffff05000000
+  - questionText: 4x + 3 = -33
+    correctAnswer: -9
+    wrongAnswers: fafffffff8fffffffbfffffffeffffff01000000
+  - questionText: 8x - 7 = 25
+    correctAnswer: 4
+    wrongAnswers: fcffffffffffffff02000000feffffff0a000000
+  - questionText: 9x + 2 = -34
+    correctAnswer: -4
+    wrongAnswers: 0300000006000000fafffffff2fffffffbffffff
+  - questionText: 9x + 1 = -53
+    correctAnswer: -6
+    wrongAnswers: fcfffffff8ffffff01000000f1fffffff0ffffff
+  - questionText: 8x - 16 = -40
+    correctAnswer: -3
+    wrongAnswers: fafffffff9ffffff01000000fcffffff04000000
+  - questionText: 2x - 12 = -8
+    correctAnswer: 2
+    wrongAnswers: 08000000fcffffff090000000a00000004000000
+  - questionText: 6x - 17 = -35
+    correctAnswer: -3
+    wrongAnswers: fefffffffcfffffffbfffffff5fffffff7ffffff
+  - questionText: 9x + 6 = 60
+    correctAnswer: 6
+    wrongAnswers: fdffffff0f0000000c0000000900000003000000
+  - questionText: 10x - 20 = -110
+    correctAnswer: -9
+    wrongAnswers: f3fffffff5fffffffbfffffffffffffffeffffff
+  - questionText: 4x + 13 = 49
+    correctAnswer: 9
+    wrongAnswers: 11000000120000000d000000ffffffff0b000000
+  - questionText: 10x + 12 = -88
+    correctAnswer: -10
+    wrongAnswers: fbfffffff9fffffff1fffffff0fffffffdffffff
+  - questionText: 3x + 3 = -12
+    correctAnswer: -5
+    wrongAnswers: f7fffffff9fffffffffffffffdffffff01000000
+  - questionText: 5x - 12 = 13
+    correctAnswer: 5
+    wrongAnswers: 09000000fdffffff04000000030000000b000000
+  - questionText: 2x - 3 = -13
+    correctAnswer: -5
+    wrongAnswers: 05000000f1fffffffdfffffff4fffffff9ffffff
+  - questionText: 6x - 1 = 47
+    correctAnswer: 8
+    wrongAnswers: 1200000007000000100000000a00000001000000
